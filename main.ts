@@ -1,7 +1,7 @@
-// Out-of-office auto-reply entry: one line, 200 characters or fewer.
+// Out-of-office auto-reply entry: a single line, 200 characters max.
 // The joke: the inbox is left unattended together with the sender's
 // confidence, and the word URGENT only upgrades how fast future-me
-// gets to ignore the message.
+// gets to ignore the message, with priority.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
